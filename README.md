@@ -1,17 +1,17 @@
 # Broken Sword Reforged Access
 
-An accessibility mod that makes Broken Sword – Shadow of the Templars: Reforged (Steam, Windows) fully playable for blind players. Everything the game shows is spoken through your screen reader, and you play the whole game with the keyboard or a game controller.
+An accessibility mod that makes Broken Sword – Shadow of the Templars: Reforged (Steam and GOG, Windows) fully playable for blind players. Everything the game shows is spoken through your screen reader, and you play the whole game with the keyboard or a game controller.
 
 Mod developer: Lirin's Workshop.
 
 ## Download
 
-Get the newest BrokenSwordReforgedAccess zip (currently 1.0.1) from the Releases page of this repository. It contains:
+Get the newest BrokenSwordReforgedAccess zip (currently 1.1.0) from the Releases page of this repository. It contains:
 
-- BS1RAccessSetup.exe, the installer. It finds the game through Steam, installs the mod and can remove it again. It only adds files to the game folder; the game's own files and your saves are never changed.
+- BS1RAccessSetup.exe, the installer. It finds the game through Steam or GOG, installs the mod and can remove it again. It only adds files to the game folder; the game's own files and your saves are never changed.
 - readme.html, the full manual in all 12 languages of the game, with every key and button.
 
-Close the game, run the installer, press Install, then start the game from Steam. You will hear "Broken Sword Reforged accessibility loaded".
+Close the game, run the installer, press Install, then start the game as usual, from Steam or GOG. You will hear "Broken Sword Reforged accessibility loaded".
 
 ## What the mod does
 
@@ -25,7 +25,7 @@ Close the game, run the installer, press Install, then start the game from Steam
 
 ## Requirements
 
-- Broken Sword – Shadow of the Templars: Reforged from Steam, on 64-bit Windows.
+- Broken Sword – Shadow of the Templars: Reforged from Steam (version 1.1.11) or GOG (version 1.1.8), on 64-bit Windows. With any other version of the game, the mod says that this version is not supported and stays switched off.
 - A screen reader such as NVDA or JAWS. Without one, the mod speaks with the Windows voice (SAPI).
 
 ## Problems and suggestions
