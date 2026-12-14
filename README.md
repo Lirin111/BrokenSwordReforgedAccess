@@ -6,7 +6,7 @@ Mod developer: Lirin's Workshop.
 
 ## Download
 
-Get BrokenSwordReforgedAccess-1.0.zip from the Releases page of this repository. It contains:
+Get the newest BrokenSwordReforgedAccess zip (currently 1.0.1) from the Releases page of this repository. It contains:
 
 - BS1RAccessSetup.exe, the installer. It finds the game through Steam, installs the mod and can remove it again. It only adds files to the game folder; the game's own files and your saves are never changed.
 - readme.html, the full manual in all 12 languages of the game, with every key and button.
