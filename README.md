@@ -28,10 +28,6 @@ Close the game, run the installer, press Install, then start the game from Steam
 - Broken Sword – Shadow of the Templars: Reforged from Steam, on 64-bit Windows.
 - A screen reader such as NVDA or JAWS. Without one, the mod speaks with the Windows voice (SAPI).
 
-## Source code
-
-The source code of the mod is not published. Only the installer is distributed here.
-
 ## Problems and suggestions
 
 Open an issue in this repository and describe what you were doing. The mod writes a log of everything it spoke and every key you pressed to A11y\a11y.log in the game folder; attaching it helps a lot.
